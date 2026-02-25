@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home|VERDICTO</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='home_styles.css') }}">
+</head>
+<body>
+    <nav>
+        <h2>VERDICTO</h2>
+        <ul>
+            <li><a href="{{ url_for('home') }}">HOME</a></li>
+            <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+            <li><a href="{{ url_for('prediction') }}">PREDICTION</a></li>
+	     <li><a href="{{ url_for('logout') }}">LOGOUT        </a></li>
+        </ul>
+    </nav>
+	<p0><h4>Welcome, {{ username }}!</h4></p0>
+	<p1><h2>AI Powered Court Law Prediction</h2><h4>Empower your legal decisions with Verdicto, an advanced AI-driven court law prediction system. Simply enter your case details, and our intelligent model analyzes legal precedents to predict possible judgments with reasoning. Whether you're a lawyer, researcher, or legal enthusiast, Verdicto helps you gain insights instantly—fast, reliable, and data-driven.</h4></p1>
+
+<div class="box-container">
+    <!-- First Box -->
+    <div class="box">
+        <h2>Prediction</h2>
+        <p>Explore AI-powered predictions for legal cases based on past precedents.</p>
+        <button onclick="location.href='prediction'">Get Predictions</button>
+    </div>
+
+    <!-- Second Box -->
+    <div class="box">
+        <h2>About Verdicto</h2>
+        <p>Learn how Verdicto transforms the legal industry with AI-driven decisions.</p>
+        <button onclick="location.href='about'">Learn More</button>
+    </div>
+</div>
+<footer class="footer">
+    &copy; 2025 @Verdicto | AI-Powered Court Law Prediction
+</footer>
+
+
+</body>
+</html>
+

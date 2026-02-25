@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Veredicto-AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+</head>
+<body>
+    <nav>
+        <h2>VERDICTO</h2>
+        <ul>
+            <li><a href="{{ url_for('home') }}">HOME</a></li>
+            <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+            <li><a href="{{ url_for('prediction') }}">PREDICTION</a></li>
+             <li><a href="{{ url_for('logout') }}">LOGOUT        </a></li>
+        </ul>
+    </nav>
+     <div class="container">
+        <p><h1>About Verdicto</h1>
+<h4>Veredicto is an advanced AI-based court law prediction system designed to assist legal professionals, researchers, and individuals by predicting case judgments based on textual descriptions. The system is built on Natural Language Processing (NLP) and Machine Learning (ML) techniques, specifically trained on Indian Penal Code (IPC) offenses to provide accurate legal insights.
+
+Our system primarily focuses on criminal law under the Indian Penal Code (IPC). Criminal cases involve offenses against the state or individuals that are punishable by law. Veredicto specializes in handling non-homicidal, non-cyber criminal cases, offering predictions based on historical legal data and precedents. Some of the key categories of cases Veredicto covers include theft and robbery, cases related to unlawful possession and forceful acquisition of property, grievous hurt and assault, offenses causing physical harm to individuals, bribery and corruption, cases involving unethical monetary transactions, rioting and public mischief, incidents of unlawful assembly and disruption of public peace, criminal intimidation and forgery, threatening individuals and falsifying documents, negligence and trespass, offenses involving reckless endangerment or unauthorized intrusion, and sexual harassment and abuse, crimes violating personal dignity and safety. By leveraging AI, Veredicto aims to analyze case details and predict potential legal outcomes, helping users understand the probable judgment and relevant IPC sections.
+
+Veredicto follows a structured methodology to ensure accurate judgment predictions. The system is trained using a curated legal dataset containing real-world case descriptions and corresponding judgments. The process involves data preprocessing, where case text is cleaned and refined using tokenization, lemmatization, and stopword removal to extract meaningful information. Feature engineering is then performed to convert legal text into numerical data using TF-IDF vectorization to identify important terms. The model is trained using a Multi-Layer Perceptron (MLP) classifier with deep learning techniques to analyze case patterns. Once the judgment is predicted, it is mapped to relevant Indian Penal Code sections, ensuring legally interpretable outputs.
+
+The technology behind Veredicto integrates cutting-edge AI and machine learning, leveraging deep learning models trained on large legal datasets. Advanced NLP techniques are employed for analyzing legal terminology, while Flask serves as the backend framework and Streamlit provides a seamless user interface for interaction. To ensure efficient processing of AI models, Veredicto utilizes Google Cloud’s GPU infrastructure, allowing for faster computations and scalable deployment. Through this combination of legal expertise and artificial intelligence, Veredicto empowers users with data-driven legal predictions, enhancing accessibility and efficiency in legal decision-making.</h4></p>
+    </div>
+
+</body>
+</html>

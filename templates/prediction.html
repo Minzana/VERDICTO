@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction | Veredicto-AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='prediction.css') }}">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.querySelector("form").addEventListener("submit", async function (event) {
+                event.preventDefault(); // Prevent default form submission
+                
+                let caseDetails = document.getElementById("case_details").value.trim();
+        
+                if (!caseDetails) {
+                    alert("Please enter case details.");
+                    return;
+                }
+        
+                let response = await fetch("/predict", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({ case_details: caseDetails })
+                });
+        
+                let result = await response.json();
+                
+                // Display the result
+                document.getElementById("result").innerHTML = `
+                    <p><strong>As per IPC </strong> ${result.ipc.join(", ")}</p>
+                    <h3>The Person is found ${result.judgment}</h3>
+                    
+                `;
+            });
+        });
+        </script>
+</head>
+<body>
+    <nav>
+        <h2>VERDICTO</h2>
+        <ul>
+            <li><a href="{{ url_for('home') }}">HOME</a></li>
+            <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+            <li><a href="{{ url_for('prediction') }}">PREDICTION</a></li>
+             <li><a href="{{ url_for('logout') }}">LOGOUT        </a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Enter Case Details</h2>
+        <form onsubmit="submitForm(event)">
+            <textarea id="case_details" name="case_details" placeholder="Type case details here..." required></textarea>
+            <button type="submit">Predict Judgment</button>
+        </form>
+        <div class="output-box" id="result">
+	 <p>Verdicto can make mistakes.Check important information.</p>
+            <!-- Prediction result will be displayed here -->
+        </div>
+    </div>
+</body>
+</html>

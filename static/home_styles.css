@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('court1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-y: auto; /* Allows scrolling */
+}
+
+/* Navbar */
+nav {
+    background: #8b5a2b;
+    color: white;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+nav h2 {
+    margin-left: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    margin-right:20px;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Fix navbar pushing content down */
+main {
+    flex-grow: 1;
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 80px; /* This ensures it does not overlap with navbar */
+    padding-bottom: 80px; /* Space for footer */
+}
+
+.box-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Ensures boxes wrap on smaller screens */
+    width: 100%;
+    padding: 20px;
+    margin-top: 500px; /* This moves the box container down */
+}
+
+.box {
+    background: transparent; 
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    box-shadow:none;
+    backdrop-filter:none;
+    color:white;
+}
+
+/* Heading color changed to brownish-gold for matching theme */
+.box h2 {
+    margin-bottom: 10px;
+    color: #8b5a2b;
+    font-weight: bold;
+}
+
+/* Button Styling */
+.box button {
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.box button:hover {
+    background-color: #704214;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: rgba(90, 62, 43, 0.8);
+    backdrop-filter: blur(5px);
+    position: relative; /* Footer moves down if content grows */
+    bottom:0px;
+}
+/* Fix p0 and p1 positioning */
+p0 {
+    position: absolute;
+    top: 90px;
+    right: 20px;
+    color: white;
+}
+
+p1 {
+    position: absolute;
+    top: 300px; /* Ensure it's not overlapping */
+    left: 50px;
+    right:700px;
+    color: white;
+   font-family: 'Playfair Display', serif; /* Stylish font */
+    font-style: italic;
+  text-align: left;
+}
+
+
+/* Ensure footer moves down */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: rgba(90, 62, 43, 0.8);
+    backdrop-filter: blur(5px);
+    position: relative; /* Make it appear at the bottom properly */
+    bottom: 0;
+    margin-top: auto; /* Push footer to bottom */
+}
+.box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+/* Heading color changed to brownish-gold for matching theme */
+.box h2 {
+    margin-bottom: 10px;
+    color: #8b5a2b;
+    font-weight: bold;
+}
+
+/* Button Styling */
+.box button {
+    background-color: #8b5a2b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.box button:hover {
+    background-color: #8b5a2b;
+}
+
+
+/* Ensure footer moves down */
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: rgba(90, 62, 43, 0.8);
+    backdrop-filter: blur(5px);
+    position: relative; /* Make it appear at the bottom properly */
+    bottom: 0;
+    margin-top: auto; /* Push footer to bottom */
+}
+
